@@ -38,6 +38,7 @@ mod file_filters;
 mod graphics;
 mod launch_profile;
 mod logging;
+mod tm;
 #[cfg(target_os = "macos")]
 mod native_color;
 #[cfg(target_os = "macos")]
@@ -268,6 +269,8 @@ fn main() -> eframe::Result {
             }
         }
     }
+    // TM AutoClip yerel yaması: yalnız TM AutoClip oturumuyla açılır.
+    tm::kapi();
     app_nap::disable();
     // The dev desktop entry is stable-only state under the XDG data dir; a Nightly profile is
     // fenced away from it and the Launcher owns its own entry.
