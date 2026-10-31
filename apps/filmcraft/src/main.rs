@@ -567,7 +567,7 @@ fn app_creator(
             }
         }
         let mut app = FilmcraftApp::new(session);
-        app.set_startup_update_check(session_notice.is_none());
+        app.set_startup_update_check(false); // TM AutoClip yamasi: surum sabit, acilista guncelleme sorulmaz
         if let Some(health) = session_notice {
             // Updated by ArtCraft Launcher, never by the stable updater.
             app.disable_updates();
