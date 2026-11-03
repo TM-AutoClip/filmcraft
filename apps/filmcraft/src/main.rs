@@ -269,7 +269,7 @@ fn main() -> eframe::Result {
             }
         }
     }
-    // TM AutoClip yerel yaması: yalnız TM AutoClip oturumuyla açılır.
+    // TM AutoClip yerel yaması: verilen TM AutoClip oturumu geçersizse açılmaz (oturumsuz açılış serbest).
     tm::kapi();
     app_nap::disable();
     // The dev desktop entry is stable-only state under the XDG data dir; a Nightly profile is
